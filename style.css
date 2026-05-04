@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  margin: 0;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+}
+
+/* MAIN BOX */
+.container {
+  width: 100%;
+  max-width: 420px;
+  margin: 20px auto;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* HEADER */
+.header-box {
+  background: #667eea;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* ERROR */
+.error {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+/* INPUTS */
+form input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* MAIN BUTTON */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* 🆕 SCROLLABLE HISTORY BOX  */
+.list-box {
+  max-height: 250px;
+  overflow-y: auto;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 4px;
+  margin-top: 6px;
+}
+
+.list-box::-webkit-scrollbar {
+  width: 5px;
+}
+
+.list-box::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+/* HISTORY ITEM */
+li {
+  list-style: none;
+  background: #f4f4f4;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+/* INCOME / EXPENSE */
+.plus {
+  border-left: 4px solid green;
+}
+
+.minus {
+  border-left: 4px solid red;
+}
+
+/* EDIT DELETE BUTTONS */
+li button {
+  margin: 3px;
+  padding: 5px 8px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  width: auto;
+}
+
+.edit {
+  background: orange;
+  color: white;
+}
+
+.delete {
+  background: red;
+  color: white;
+}
+
+/*  POPUP STYLE */
+.popup {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+/* hide popup */
+.hidden {
+  display: none;
+}
+
+/* animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+/* 📱 MOBILE FIX */
+@media (max-width: 500px) {
+  .container {
+    margin: 10px;
+    padding: 10px;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  li button {
+    width: 100%;
+  }
+}

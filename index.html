@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--  POPUP BOX -->
+<div id="popup" class="popup hidden">
+  <p id="popupText"></p>
+</div>
+
+<div class="container">
+
+  <div class="header-box">
+    <h1>💰 Expense Tracker</h1>
+    <p>Track your money easily</p>
+  </div>
+
+  <h3>Balance: Rs. <span id="balance">0</span></h3>
+  <h4>Income: Rs. <span id="income">0</span></h4>
+  <h4>Expense: Rs. <span id="expense">0</span></h4>
+
+  <form id="form">
+
+    <div id="error" class="error"></div>
+
+    <select id="category">
+      <option value="Food">🍔 Food</option>
+      <option value="Travel">🚗 Travel</option>
+      <option value="Shopping">🛍️ Shopping</option>
+      <option value="Other">📦 Other</option>
+    </select>
+
+    <input type="text" id="text" placeholder="Description">
+    <input type="text" id="amount" placeholder="Amount (+/-)">
+    <input type="date" id="date">
+
+    <button>Add Transaction</button>
+  </form>
+
+  <button onclick="clearAll()">Clear All</button>
+
+  <h3>History</h3>
+
+  <!--  NEW - scrollable box -->
+  <div class="list-box">
+    <ul id="list"></ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
